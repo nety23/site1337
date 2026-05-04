@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школьный форум | Чат</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/avatar1.webp" alt="Логотип" class="logo-img">
+        <h1>Школьный форум</h1>
+    </div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="topics.html">Темы</a>
+        <a href="chat.html">Чат</a>
+        <a href="history.html">История школы</a>
+        <a href="https://sosh7-lobnya.edumsko.ru/" target="_blank">Сайт школы №7</a>
+    </nav>
+</header>
+
+<main>
+    <h2>💬 Общий чат школы</h2>
+    
+    <!-- Форма регистрации/входа (без почты) -->
+    <div id="login-area" class="login-area">
+        <h3>Вход в чат</h3>
+        <p>Придумай себе имя — и общайся!</p>
+        <input type="text" id="nickname" placeholder="Твой никнейм" maxlength="20">
+        <button onclick="login()">Войти в чат</button>
+        <div id="login-error" class="error-msg"></div>
+    </div>
+
+    <!-- Сам чат (показывается после входа) -->
+    <div id="chat-area" style="display: none;">
+        <div class="chat-user-info">
+            <span>👤 Ты вошёл как: <strong id="current-user"></strong></span>
+            <button onclick="logout()" class="logout-btn">Выйти</button>
+        </div>
+
+        <!-- Окно с сообщениями -->
+        <div id="messages" class="chat-messages"></div>
+
+        <!-- Форма отправки сообщения -->
+        <div class="message-form">
+            <input type="text" id="message-input" placeholder="Напиши сообщение..." maxlength="300">
+            <button onclick="sendMessage()">📨 Отправить</button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>Школьный форум | Неофициальный сайт учеников школы №7, Лобня</p>
+    <p><a href="https://sosh7-lobnya.edumsko.ru/" target="_blank">Официальный сайт школы</a> | 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
